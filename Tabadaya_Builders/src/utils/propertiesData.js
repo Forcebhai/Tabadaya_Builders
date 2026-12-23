@@ -1,0 +1,245 @@
+// src/utils/propertiesData.js
+
+import SilverwoodManorImg from "../assets/image.png";
+import PalmstoneResidencesImg from "../assets/image.png";
+import CedarGroveEstateImg from "../assets/image.png";
+import HillsideHavenImg from "../assets/image.png";
+import TheOakridgeVillaImg from "../assets/image.png";
+import BluebellHeightsImg from "../assets/image.png";
+
+export const properties = [
+  {
+    id: 1,
+    name: "Camellia Residency",
+    price: "₹10000000 ",
+    numericPrice: 10000000,
+    address: "6391 Elgin St. Celina, Delaware 10299",
+    category: "Villa",
+    beds: 2,
+    baths: 2,
+    area: "5.7 x 8 m",
+    sqft: 1200,
+    image: SilverwoodManorImg,
+    yield: "10.4%",
+    coordinates: { x: 32, y: 38 },
+    featured: true,
+    rating: 4.8,
+    description: "A gorgeous modern villa with stunning glass walls, concrete pillars, and rich wood paneling, set in a private, quiet landscape.",
+    longDescription: "Silverwood Manor represents the pinnacle of modern architectural luxury. Crafted with custom warm cedar paneling, high-impact glass facades, and raw structural concrete, this property blends nature and structure beautifully. Includes double-height ceilings, a professional-grade kitchen, a sunken fireplace lounge, and an infinity pool that overlooks the Delaware forest.",
+    agent: {
+      name: "Marcus Aurelius",
+      title: "Senior Luxury Advisor",
+      avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&h=150&q=80",
+      phone: "+1 (555) 234-5678",
+      email: "marcus@realnest.com"
+    }
+  },
+  {
+    id: 2,
+    name: "Palmstone Residences",
+    price: "$2,500",
+    numericPrice: 2500,
+    address: "1901 Thornridge Cir. Shiloh, Hawaii 81063",
+    category: "Villa",
+    beds: 4,
+    baths: 2,
+    area: "6.7 x 9.5 m",
+    sqft: 1850,
+    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80",
+    yield: "11.2%",
+    coordinates: { x: 55, y: 25 },
+    featured: true,
+    rating: 4.9,
+    description: "An elegant asymmetrical coastal residence with open spaces, modern glazing, and rich architectural details.",
+    longDescription: "Palmstone Residences offers an idyllic coastal lifestyle. Built to capture tropical breezes, its open-floor concept seamlessly connects the interior living space to a 1,200 sq.ft outdoor wooden deck. Equipped with solar roof panels, smart home climate systems, and high-end marble details in all bathrooms.",
+    agent: {
+      name: "Sophia Lorenz",
+      title: "Coastal Portfolio Lead",
+      avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150&q=80",
+      phone: "+1 (555) 876-5432",
+      email: "sophia@realnest.com"
+    }
+  },
+  {
+    id: 3,
+    name: "Cedar Grove Estate",
+    price: "$3,550",
+    numericPrice: 3550,
+    address: "1901 Thornridge Cir. Shiloh, Hawaii 81063",
+    category: "Villa",
+    beds: 3,
+    baths: 3,
+    area: "8 x 12 m",
+    sqft: 2200,
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80",
+    yield: "9.8%",
+    coordinates: { x: 78, y: 45 },
+    featured: true,
+    rating: 4.7,
+    description: "Minimalist cubic architectural design featuring gorgeous matte black panels, premium warm lighting, and private courtyard.",
+    longDescription: "Cedar Grove Estate stands out as a dark-mode architectural masterpiece. The premium charred-cedar exterior cladding (Shou Sugi Ban style) provides exceptional thermal isolation and breathtaking nighttime aesthetics. Inside, enjoy polished white terrazzo flooring, automated skylights, and a temperature-controlled glass wine cellar.",
+    agent: {
+      name: "Marcus Aurelius",
+      title: "Senior Luxury Advisor",
+      avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&h=150&q=80",
+      phone: "+1 (555) 234-5678",
+      email: "marcus@realnest.com"
+    }
+  },
+  {
+    id: 4,
+    name: "Hillside Haven",
+    price: "$1,400",
+    numericPrice: 1400,
+    address: "3517 W. Gray St. Utica, Pennsylvania 57867",
+    category: "Apartment",
+    beds: 4,
+    baths: 2,
+    area: "6 x 8 m",
+    sqft: 1100,
+    image: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80",
+    yield: "12.4%",
+    coordinates: { x: 22, y: 65 },
+    featured: true,
+    rating: 4.6,
+    description: "A bright, glass-walled luxury hillside apartment featuring clean geometric frames and breathtaking mountain views.",
+    longDescription: "Perched above the tree line in Pennsylvania's pristine hills, Hillside Haven features panoramic views from every room. This luxury flat features custom aluminum frames, triple-pane sound-proof glass, radiant-heat oak floorboards, and a broad wrapping balcony that offers incredible views of the sunset.",
+    agent: {
+      name: "Lucas Vance",
+      title: "Metropolitan Agent",
+      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&h=150&q=80",
+      phone: "+1 (555) 432-1098",
+      email: "lucas@realnest.com"
+    }
+  },
+  {
+    id: 5,
+    name: "The Oakridge Villa",
+    price: "$2,500",
+    numericPrice: 2500,
+    address: "243 Curlew Road, Palm Harbor, TX",
+    category: "Villa",
+    beds: 2,
+    baths: 1,
+    area: "5 x 7.5 m",
+    sqft: 980,
+    image: "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=800&q=80",
+    yield: "8.7%",
+    coordinates: { x: 45, y: 70 },
+    featured: true,
+    rating: 4.5,
+    description: "Warm, light wood tones combined with polished concrete inside a modern mid-century styled custom forest villa.",
+    longDescription: "The Oakridge Villa is an intimate, designer-decorated getaway. Integrating natural local pine with refined polished industrial concrete floors, it achieves the perfect warm-brutalism tone. Complete with customized minimalist lights, floating steel staircases, and a detached wooden Swedish sauna cabin.",
+    agent: {
+      name: "Sophia Lorenz",
+      title: "Coastal Portfolio Lead",
+      avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150&q=80",
+      phone: "+1 (555) 876-5432",
+      email: "sophia@realnest.com"
+    }
+  },
+  {
+    id: 6,
+    name: "Bluebell Heights",
+    price: "$1,500",
+    numericPrice: 1500,
+    address: "3517 W. Gray St. Utica, Pennsylvania 57867",
+    category: "Apartment",
+    beds: 3,
+    baths: 1,
+    area: "5 x 7 m",
+    sqft: 900,
+    image: "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800&q=80",
+    yield: "9.3%",
+    coordinates: { x: 62, y: 55 },
+    featured: true,
+    rating: 4.4,
+    description: "Elegant modern multi-story apartment with floor-to-ceiling windows and clean minimalist furnishings.",
+    longDescription: "Featuring standard-setting urban refinement, Bluebell Heights features luxury amenities in a highly optimized footprint. Features bespoke dark walnut cabinetry, premium built-in kitchen appliances, smart energy monitoring systems, and access to a common luxury rooftop deck.",
+    agent: {
+      name: "Lucas Vance",
+      title: "Metropolitan Agent",
+      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&h=150&q=80",
+      phone: "+1 (555) 432-1098",
+      email: "lucas@realnest.com"
+    }
+  },
+  {
+    id: 7,
+    name: "Luxury Oceanfront Bungalow",
+    price: "$4,200",
+    numericPrice: 4200,
+    address: "12 Catonsville St, Catonsville, MD 21228",
+    category: "Penthouse",
+    beds: 3,
+    baths: 2,
+    area: "8.5 x 14 m",
+    sqft: 1500,
+    image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+    yield: "10.8%",
+    coordinates: { x: 48, y: 36 },
+    featured: true,
+    rating: 5.0,
+    description: "Stunning waterfront glass estate overlooking the private ocean bay with premium amenities.",
+    longDescription: "This premium waterfront bungalow represents pure luxury living. Featuring a completely custom perimeter of uninterrupted structural glazing, it offers unfiltered views of the ocean. Features full solid-brass bathroom hardware, state-of-the-art climate zone control, automated curtains, and a private dock.",
+    agent: {
+      name: "Sophia Lorenz",
+      title: "Coastal Portfolio Lead",
+      avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150&q=80",
+      phone: "+1 (555) 876-5432",
+      email: "sophia@realnest.com"
+    }
+  },
+  {
+    id: 8,
+    name: "Stockholm Urban Penthouse",
+    price: "$5,800",
+    numericPrice: 5800,
+    address: "Nybrogatan 12, Stockholm, Sweden",
+    category: "Penthouse",
+    beds: 3,
+    baths: 3,
+    area: "9 x 13 m",
+    sqft: 2000,
+    image: "https://images.unsplash.com/photo-1567496898669-ee935f5f647a?auto=format&fit=crop&w=800&q=80",
+    yield: "11.5%",
+    coordinates: { x: 38, y: 15 },
+    featured: false,
+    rating: 4.9,
+    description: "Luxury Scandinavian penthouse in the heart of Stockholm featuring high ceilings and private wrap-around terrace.",
+    longDescription: "This high-rise architectural gem provides custom Swedish white oak elements, deep basalt stone fixtures, high ceilings, and a wood-burning fireplace. Includes an integrated wellness zone with steam sauna, private parking, and a wrapping garden terrace overlooking the rooftops of Stockholm.",
+    agent: {
+      name: "Marcus Aurelius",
+      title: "Senior Luxury Advisor",
+      avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&h=150&q=80",
+      phone: "+1 (555) 234-5678",
+      email: "marcus@realnest.com"
+    }
+  },
+  {
+    id: 9,
+    name: "Zurich Lake Patio House",
+    price: "$4,900",
+    numericPrice: 4900,
+    address: "Seestrasse 41, Zurich, Switzerland",
+    category: "Patio",
+    beds: 2,
+    baths: 2,
+    area: "7.5 x 11 m",
+    sqft: 1400,
+    image: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80",
+    yield: "9.6%",
+    coordinates: { x: 15, y: 42 },
+    featured: false,
+    rating: 4.8,
+    description: "Lakefront patio villa featuring glass corridors, structural steel, and beautiful courtyard gardens.",
+    longDescription: "Nestled along the slopes of Zurich Lake, this luxury patio house combines concrete architecture with organic landscapes. An internal courtyard brings light directly to the core of the house, bouncing off modern custom water features and bespoke steel and stone elements.",
+    agent: {
+      name: "Sophia Lorenz",
+      title: "Coastal Portfolio Lead",
+      avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150&q=80",
+      phone: "+1 (555) 876-5432",
+      email: "sophia@realnest.com"
+    }
+  }
+];
